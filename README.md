@@ -1,7 +1,5 @@
 # CSC 4101 Project 2 — Scheme Interpreter
 
-Group members are Isma Swati and Corbin Brescher.
-
 Requires Python 3.10 or newer. Run `make`, then `python3 Scheme4101.py` from this directory. For a saved input file, use `python3 Scheme4101.py < test.scm`. The supplied skeleton’s `-d` scanner option is supported.
 
 `SPP.py` contains the completed Project 1 scanner, parser, parse-tree classes, and pretty-printer. Its scanner accepts a stream so the top-level loop and `read` share a parser. Scheme lists use the original `Cons` and `Nil` classes. Pair mutation updates the associated printing strategy.
