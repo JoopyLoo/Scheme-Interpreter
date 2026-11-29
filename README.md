@@ -1,4 +1,4 @@
-# CSC 4101 Project 2 — Scheme Interpreter
+# Project 2 — Scheme Interpreter
 
 Requires Python 3.10 or newer. Run `make`, then `python3 Scheme4101.py` from this directory. For a saved input file, use `python3 Scheme4101.py < test.scm`. The supplied skeleton’s `-d` scanner option is supported.
 
